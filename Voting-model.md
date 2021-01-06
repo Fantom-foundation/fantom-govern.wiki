@@ -56,7 +56,7 @@ gov.vote(voter, proposalID, choices, {from: voter});
 
 In the example, there's a proposal #450 with the following options: {"black", "dark-gray", "gray", "light-gray", "white", "bright white"}
 
-Let's assume that there's 5 opinion scales {0, 2, 3, 4, 5} to represent {strongly disagree, disagree, neutral, agree and strongly agree}
+Let's assume that there's 5 opinion scales {0, 1, 2, 3, 4} to represent {strongly disagree, disagree, neutral, agree and strongly agree}
 
 If a voter has an intention to vote for proposal rejection, then he has to vote {0, 0, 0, 0, 0, 0}, which means "I strongly disagree with the whole proposal":
 ```javascript
