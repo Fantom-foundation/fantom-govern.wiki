@@ -18,8 +18,8 @@ That being said, the opinion scale defines an exact measure of agreement which v
 
 Within a governable contract, voters can get delegations from other voters.
 
-When voter makes a vote, the contract assumes that all his delegators agree with it, effectively increasing vote's weight.
-If a delegator doesn't agree with the opinions of a voter he delegated to, then he can override it with his own vote.
+For every delegation and every proposal, the governance contract assumes that delegator contributes his weight to a vote of a voter he delegated to,
+unless delegator places his own vote for the proposal.
 
 #### Voting tally
 
@@ -38,19 +38,6 @@ If no option received an agreement ratio higher than `Minimum voting agreement`,
 Otherwise, an option with maximum agreement wins the election.
 
 Check out [proposal states](Proposal-states) for additional details.
-
-#### Placing a vote
-
-If you're voting as a delegator, use:
-```javascript
-gov.vote(delegatedTo, proposalID, choices, {from: voter});
-```
-It will override a decision regarding this proposal of a voter you delegated to (if any)
-
-If you're voting as a self-voter (i.e. you have your own voting power, not delegated to another voter), then use:
-```javascript
-gov.vote(voter, proposalID, choices, {from: voter});
-```
 
 #### Example
 
